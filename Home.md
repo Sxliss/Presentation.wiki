@@ -1,7 +1,7 @@
 
 <img width="900" height="400" alt="80_sin_titulo_20261129214958" src="https://github.com/user-attachments/assets/d7c81dd9-8873-4963-a07a-aac2a5bdcf01" />
 
-## : b𝕕aᥡ ࣪ㅤ 09/03 ㅤ𓏼 ★ㅤmÚsic ࣪ ㅤ Alternative/Indie
+## : b𝕕aᥡ ࣪ㅤ 09/03 ㅤ𓏼 ★ㅤ 𝕥ყpe oϝ  ოusic  ࣪ ㅤ Alternative/Indie
 ### ㅤ。 Coil & Sprout Kinnies 𓏼ㅤMain fandoms: Phighting & DW
 
 `𓈒♡ ໃ゛ㅤ Before you Interact`
